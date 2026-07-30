@@ -1,0 +1,20 @@
+{
+  "functions": {
+    "source": "functions"
+  },
+  "flutter": {
+    "platforms": {
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "com-example-bucklerinspe-1e23e",
+          "configurations": {
+            "ios": "1:172959731719:ios:dc5cf473f11b2cb3199aa2",
+            "macos": "1:172959731719:ios:dc5cf473f11b2cb3199aa2",
+            "web": "1:172959731719:web:44cc405f71b6d9c7199aa2",
+            "windows": "1:172959731719:web:bc4f8c10c1717088199aa2"
+          }
+        }
+      }
+    }
+  }
+}
